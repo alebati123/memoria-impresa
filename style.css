@@ -12,8 +12,8 @@
     --text-body: #f1f5f9;
     --text-muted: rgba(255, 255, 255, 0.75);
 
-    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    --font-serif: 'Merriweather', Georgia, serif;
+    --font-heading: 'Barlow', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-body: 'General Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 *, *::before, *::after {
@@ -38,7 +38,7 @@ body {
     background-repeat: no-repeat;
     background-attachment: fixed;
     color: var(--text-body);
-    font-family: var(--font-serif);
+    font-family: var(--font-body);
     line-height: 1.8;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
@@ -100,11 +100,11 @@ img {
     flex: 1;
     width: 100%;
     max-width: 100%;
-    padding: 30px 4vw 20px 3.5vw;
+    padding: 30px 4vw 20px 4vw;
     display: grid;
-    grid-template-columns: minmax(280px, 32%) 1fr;
+    grid-template-columns: minmax(280px, 35%) 1fr;
     align-items: center;
-    gap: 20px;
+    gap: clamp(36px, 5vw, 72px);
 }
 
 .cover-left-text {
@@ -112,23 +112,24 @@ img {
     flex-direction: column;
     justify-content: center;
     text-align: left;
+    max-width: 500px;
     padding-left: 0;
     z-index: 3;
 }
 
 .cover-title {
-    font-family: var(--font-sans);
+    font-family: var(--font-heading);
     font-size: clamp(2.1rem, 3.5vw, 3.25rem);
     font-weight: 700;
     line-height: 1.14;
     color: #ffffff;
     margin-bottom: 18px;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.01em;
     text-shadow: 0 4px 18px rgba(0, 0, 0, 0.55);
 }
 
 .cover-summary {
-    font-family: var(--font-sans);
+    font-family: var(--font-body);
     font-size: clamp(1.02rem, 1.25vw, 1.2rem);
     font-weight: 400;
     line-height: 1.65;
@@ -139,19 +140,20 @@ img {
 .cover-right-logo {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-end;
     width: 100%;
+    padding-right: 1.5vw;
 }
 
-/* Logo blanco ampliado aún más */
+/* Logo blanco ampliado y corrido hacia la derecha para no tocar las letras */
 .cover-logo-white {
     width: 100%;
-    max-width: 1200px;
+    max-width: 1100px;
     max-height: 86vh;
     height: auto;
     object-fit: contain;
-    transform: scale(1.15);
-    transform-origin: center center;
+    transform: translateX(20px) scale(1.1);
+    transform-origin: center right;
     filter: drop-shadow(0 18px 45px rgba(0, 0, 0, 0.7));
 }
 
@@ -210,10 +212,10 @@ img {
 .story-nav-link {
     display: inline-block;
     padding: 14px 4px;
-    font-family: var(--font-sans);
-    font-size: 0.8rem;
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
     font-weight: 600;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.05em;
     color: var(--text-muted);
     text-decoration: none;
     border-bottom: 2px solid transparent;
@@ -251,7 +253,7 @@ img {
 }
 
 .sm-intro-title {
-    font-family: var(--font-sans);
+    font-family: var(--font-heading);
     font-size: clamp(1.7rem, 2.8vw, 2.25rem);
     font-weight: 700;
     line-height: 1.25;
@@ -260,14 +262,14 @@ img {
 }
 
 .sm-intro-lead {
-    font-family: var(--font-serif);
+    font-family: var(--font-body);
     font-size: clamp(1.06rem, 1.4vw, 1.2rem);
     line-height: 1.85;
     color: var(--text-body);
 }
 
 .sm-h2 {
-    font-family: var(--font-sans);
+    font-family: var(--font-heading);
     font-size: clamp(1.4rem, 2.3vw, 1.85rem);
     font-weight: 700;
     line-height: 1.3;
@@ -281,7 +283,7 @@ img {
 }
 
 .sm-h3 {
-    font-family: var(--font-sans);
+    font-family: var(--font-heading);
     font-size: clamp(1.18rem, 1.8vw, 1.42rem);
     font-weight: 600;
     line-height: 1.45;
@@ -290,8 +292,8 @@ img {
 }
 
 .sm-h4 {
-    font-family: var(--font-sans);
-    font-size: 1.06rem;
+    font-family: var(--font-heading);
+    font-size: 1.08rem;
     font-weight: 600;
     line-height: 1.65;
     color: var(--text-primary);
@@ -299,7 +301,7 @@ img {
 }
 
 .sm-paragraph {
-    font-family: var(--font-serif);
+    font-family: var(--font-body);
     font-size: 1.04rem;
     line-height: 1.85;
     color: var(--text-body);
@@ -323,7 +325,7 @@ img {
 }
 
 .sm-bullet-list li p {
-    font-family: var(--font-serif);
+    font-family: var(--font-body);
     font-size: 1.02rem;
     line-height: 1.82;
 }
@@ -341,8 +343,8 @@ img {
 }
 
 .sm-caption {
-    font-family: var(--font-sans);
-    font-size: 0.82rem;
+    font-family: var(--font-body);
+    font-size: 0.84rem;
     line-height: 1.55;
     color: var(--text-muted);
     margin-top: 10px;
@@ -362,9 +364,10 @@ img {
     appearance: none;
     background-color: #ffffff;
     color: #0f172a;
-    font-family: var(--font-sans);
-    font-size: 0.92rem;
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
     font-weight: 600;
+    letter-spacing: 0.02em;
     padding: 12px 24px;
     border: none;
     border-radius: 4px;
@@ -430,9 +433,10 @@ img {
 }
 
 .doc-sheet-title {
-    font-family: var(--font-sans);
-    font-size: 0.88rem;
+    font-family: var(--font-heading);
+    font-size: 0.94rem;
     font-weight: 600;
+    letter-spacing: 0.02em;
     color: #ffffff;
 }
 
@@ -440,7 +444,7 @@ img {
     background: transparent;
     border: 1px solid rgba(255, 255, 255, 0.28);
     color: var(--text-body);
-    font-family: var(--font-sans);
+    font-family: var(--font-body);
     font-size: 0.78rem;
     padding: 4px 10px;
     border-radius: 4px;
@@ -455,7 +459,7 @@ img {
 
 .doc-sheet-content {
     padding: 24px 26px;
-    font-family: var(--font-sans);
+    font-family: var(--font-body);
     font-size: 0.95rem;
     line-height: 1.7;
     color: var(--text-body);
@@ -470,6 +474,7 @@ img {
 }
 
 .doc-heading {
+    font-family: var(--font-heading);
     font-weight: 700;
     color: #ffffff;
     letter-spacing: 0.02em;
@@ -543,15 +548,16 @@ img {
 }
 
 .credits-heading {
-    font-family: var(--font-sans);
-    font-size: 1.65rem;
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
     font-weight: 700;
+    letter-spacing: 0.02em;
     color: var(--text-primary);
     margin-bottom: 10px;
 }
 
 .credits-lead {
-    font-family: var(--font-serif);
+    font-family: var(--font-body);
     font-size: 1.02rem;
     color: var(--text-body);
 }
@@ -576,8 +582,8 @@ img {
 }
 
 .credits-team-title {
-    font-family: var(--font-sans);
-    font-size: 0.82rem;
+    font-family: var(--font-heading);
+    font-size: 0.88rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.08em;
@@ -590,7 +596,7 @@ img {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 8px 20px;
-    font-family: var(--font-sans);
+    font-family: var(--font-body);
     font-size: 0.96rem;
     font-weight: 500;
     color: #ffffff;
@@ -603,7 +609,7 @@ img {
     gap: 16px;
     padding-top: 18px;
     border-top: 1px solid var(--border-subtle);
-    font-family: var(--font-sans);
+    font-family: var(--font-body);
     font-size: 0.88rem;
     color: var(--text-muted);
 }
@@ -627,13 +633,20 @@ img {
     .cover-left-text {
         text-align: left;
         align-items: flex-start;
+        max-width: 100%;
+    }
+
+    .cover-right-logo {
+        justify-content: center;
+        padding-right: 0;
     }
 
     .cover-logo-white {
         width: 100%;
         max-width: 100%;
         max-height: 58vh;
-        transform: scale(1.08);
+        transform: scale(1.04);
+        transform-origin: center center;
     }
 
     /* En celular la barra queda en 1 sola línea deslizable, sin ocupar media pantalla */

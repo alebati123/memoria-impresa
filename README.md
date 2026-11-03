@@ -18,3 +18,4 @@ Los carteles de protesta funcionan como huellas visuales en las calles que manti
 
 ### Licenciamiento
 Contenido bajo licencia **Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)**.
+
