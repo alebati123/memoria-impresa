@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memoria del pasado y expresión del presente.</title>
+    <meta name="description" content="Los carteles de protesta funcionan como huellas visuales en las calles que mantienen vivas las luchas del pasado en la memoria colectiva.">
+
+    <!-- Tipografías limpias estilo ArcGIS StoryMaps -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================================================
+         PORTADA ESTILO STORYMAP
+         Texto centrado a la izquierda + Logo blanco bien grande centrado a la derecha
+         + Imagen de encabezado difuminada en el fondo
+         ========================================================================== -->
+    <header class="story-cover" id="inicio">
+        <!-- Imagen de encabezado difuminada en el fondo -->
+        <div class="cover-bg-wrapper">
+            <img src="encabezado.jpeg" alt="Fondo encabezado Memoria Impresa" class="cover-bg-image">
+            <div class="cover-bg-gradient"></div>
+        </div>
+
+        <!-- Contenedor principal en 2 columnas: Texto a la izquierda, Logo bien grande a la derecha -->
+        <div class="cover-content-split">
+            <div class="cover-left-text">
+                <h1 class="cover-title">Memoria del pasado y expresión del presente.</h1>
+                <p class="cover-summary">
+                    Los carteles de protesta funcionan como huellas visuales en las calles que mantienen vivas las luchas del pasado en la memoria colectiva.
+                </p>
+            </div>
+
+            <div class="cover-right-logo">
+                <img src="logo blanco.png" alt="Memoria Impresa - El diseño de las luchas" class="cover-logo-white">
+            </div>
+        </div>
+
+        <!-- Indicador inferior de desplazamiento -->
+        <a href="#nav-bar" class="cover-scroll-indicator" aria-label="Desplazarse al contenido">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </a>
+    </header>
+
+    <!-- ==========================================================================
+         BARRA DE NAVEGACIÓN DE SECCIONES (SIN CORTES DE TEXTO)
+         ========================================================================== -->
+    <nav class="story-navigation" id="nav-bar" aria-label="Navegación de la historia">
+        <div class="story-nav-inner">
+            <ul class="story-nav-list">
+                <li>
+                    <a href="#seccion-01" class="story-nav-link active" data-target="seccion-01">
+                        SECCIÓN 01 // NOTA ORIGINAL
+                    </a>
+                </li>
+                <li>
+                    <a href="#seccion-02" class="story-nav-link" data-target="seccion-02">
+                        SECCIÓN 2 // PIEZA GRÁFICA
+                    </a>
+                </li>
+                <li>
+                    <a href="#seccion-03" class="story-nav-link" data-target="seccion-03">
+                        SECCIÓN 03 // ARCHIVO Y RECOMENDACIÓN CURADA
+                    </a>
+                </li>
+                <li>
+                    <a href="#creditos" class="story-nav-link" data-target="creditos">
+                        MEMORIA IMPRESA
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==========================================================================
+         CUERPO CONTINUO DEL ARTÍCULO
+         ========================================================================== -->
+    <main class="story-main">
+        <div class="story-column">
+
+            <!-- ==================================================================
+                 INTRODUCCIÓN ANTES DE LA SECCIÓN 01
+                 ================================================================== -->
+            <section class="story-section story-intro" id="introduccion">
+                <h2 class="sm-intro-title">¿Qué nos dice hoy la gráfica de ayer?</h2>
+                <p class="sm-intro-lead">
+                    Tiempo después de una marcha, volver a ver un afiche desgastado en la pared nos devuelve al instante del reclamo. A través del cartel, el diseño gráfico captura la urgencia de una manifestación y la convierte en un recordatorio constante que sigue habitando nuestro día a día.
+                </p>
+            </section>
+
+            <!-- ==================================================================
+                 SECCIÓN 01 // NOTA ORIGINAL
+                 ================================================================== -->
+            <section class="story-section" id="seccion-01">
+                <h2 class="sm-h2">SECCIÓN 01 // NOTA ORIGINAL</h2>
+
+                <h3 class="sm-h3">
+                    <em>El cartel no termina cuando baja la bandera: el testimonio gráfico tras la Marcha Federal Universitaria</em>
+                </h3>
+
+                <p class="sm-paragraph">
+                    Conversamos con Nicolas Quaiotti, estudiante avanzado de la Universidad Nacional de Rosario (UNR), sobre el proceso de diseñar, estampar y salir a pegar afiches en la última Marcha Federal Universitaria. Una mirada desde la vereda sobre cómo un trozo de papel y engrudo transforma el reclamo estudiantil en un documento permanente de la memoria colectiva urbana.
+                </p>
+
+                <h4 class="sm-h4">
+                    Huellas Gráfica: Cuando se convocó la Marcha Federal Universitaria, las aulas y los talleres se llenaron de producción gráfica rápida. ¿Cómo fue ese momento previo en la facultad y qué buscaban comunicar visualmente?
+                </h4>
+
+                <p class="sm-paragraph">
+                    <strong>Nicolas Quaiotti:</strong> Fue una vorágine hermosa; estábamos pensando en qué cartón, papel sulfito o pliego que teníamos a mano servía para salir a la calle. Nos juntamos en los talleres a cortar plantillas de esténcil y a componer frases con marcadores gruesos. «La universidad pública se defiende», «Educación no se vende». El diseño ahí no es un adorno corporativo, es pura trinchera visual.
+                </p>
+
+                <p class="sm-paragraph">
+                    <strong>CP:</strong> Mucha gente suele pensar que la gráfica callejera es desechable: se marcha, se grita y al día siguiente se limpia la calle. Desde tu lugar, ¿qué pasa con esas piezas semanas o meses después?
+                </p>
+
+                <p class="sm-paragraph">
+                    <strong>NQ:</strong> Pasa exactamente lo contrario: el cartel sobrevive al acto. La marcha termina cuando la plaza se desconcentra, pero el diseño queda fijado en las paredes, en las columnas de alumbrado, en las paradas de colectivo. Con las semanas, el sol le come el color y la lluvia despega una esquina. Ese deterioro natural, lejos de destruirlo, lo vuelve un registro histórico en tiempo real. Cuando pasas por la esquina de la facultad o por el centro y todavía ves ese afiche rasgado con el logo de la facu, el reclamo no se apagó: te sigue interpelando desde el muro.
+                </p>
+
+                <p class="sm-paragraph">
+                    <strong>CP:</strong> ¿Por qué creés que una sociedad recuerda una manifestación o una lucha puntual a través de imágenes y afiches específicos más que a través de discursos o notas periodísticas?
+                </p>
+
+                <p class="sm-paragraph">
+                    <strong>NQ:</strong> Porque el diseño apela a la síntesis emocional y simbólica. La memoria colectiva se ancla en íconos visuales. Cuando pensamos en las marchas universitarias de nuestra historia, inmediatamente se nos vienen a la cabeza contrastes fuertes: el blanco y negro, la silueta de un libro en alto, la estampita de Pilar Dibujito. El cartel callejero funciona como un gatillo: basta ver una tipografía o una composición para reconstruir quiénes éramos, qué sentíamos y por qué estábamos parados en esa avenida en ese instante exacto.
+                </p>
+
+                <p class="sm-paragraph">
+                    <strong>CP:</strong> Si tuvieras que definir qué huella deja el diseño gráfico en las paredes de nuestra ciudad tras un reclamo así, ¿Cuál sería?
+                </p>
+
+                <p class="sm-paragraph">
+                    <strong>NQ:</strong> Deja una constancia física de que la comunidad estuvo ahí y no se quedó callada. Las paredes son el pizarrón público de una sociedad. Cada afiche pegado en una movilización universitaria es una huella gráfica que le dice al vecino: «Esto pasó, esto nos dolió y esto seguimos defendiendo».
+                </p>
+
+                <!-- Botón que despliega la pestaña con la Ficha Técnica en la misma página -->
+                <div class="sm-button-wrapper">
+                    <button type="button" class="sm-button" data-toggle-doc="doc-seccion-01" aria-expanded="false" aria-controls="doc-seccion-01">
+                        <span>Ficha Técnica y Atribución Legal</span>
+                        <svg class="sm-btn-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Pestaña desplegable en la misma página: Documento Ficha Técnica Sección 01 -->
+                <div class="doc-tab-panel" id="doc-seccion-01" hidden>
+                    <div class="doc-sheet">
+                        <div class="doc-sheet-header">
+                            <span class="doc-sheet-title">Ficha Técnica y Atribución Legal [ SECCIÓN 01 // NOTA ORIGINAL ]</span>
+                            <button type="button" class="doc-sheet-close" data-close-doc="doc-seccion-01" aria-label="Cerrar pestaña">
+                                &times; Cerrar
+                            </button>
+                        </div>
+                        <div class="doc-sheet-content">
+                            <p class="doc-heading">FICHA EDITORIAL &amp; GESTIÓN DE DERECHOS:</p>
+                            <p><strong>Tipo de pieza:</strong> Nota periodística original (formato entrevista testimonial escrita).</p>
+                            <p><strong>Autoría y producción:</strong> Equipo Huellas Gráficas — Legislación y Práctica Profesional (FAPyD - UNR, 2026).</p>
+                            <p><strong>Entrevistado:</strong> Nicolas Quaiotti (Estudiante de Diseño Gráfico / UNR — Testimonio y cesión de contenido para fines didácticos).</p>
+                            <p><strong>Régimen de derechos:</strong> Obra textual original producida íntegramente por los integrantes del grupo.</p>
+                            <p><strong>Licencia abierta sugerida:</strong> Creative Commons Atribución NoComercial CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0).</p>
+                            <p><strong>Costo de licenciamiento:</strong> $0 ARS / $0 USD.</p>
+                            <hr class="doc-divider">
+                            <p>
+                                La licencia Creative Commons CC BY-NC-SA 4.0 establece las condiciones legales bajo las cuales el público puede usar, compartir y adaptar una obra. Sus componentes significan:
+                            </p>
+                            <ul class="doc-list">
+                                <li><strong>● BY (Atribución):</strong> Se debe dar el crédito correspondiente al autor original, proporcionar un enlace a la licencia e indicar si se realizaron cambios.</li>
+                                <li><strong>● NC (No Comercial):</strong> El material no puede ser utilizado para obtener ventajas comerciales ni fines de lucro monetario.</li>
+                                <li><strong>● SA (Compartir Igual):</strong> Si alguien remezcla, transforma o crea una obra derivada a partir de este material, debe distribuir su nueva versión obligatoriamente bajo esta misma licencia exacta.</li>
+                                <li><strong>● 4.0 Internacional:</strong> Es la versión estandarizada actual de la licencia, diseñada para tener validez legal en todo el mundo.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 SECCIÓN 2 // PIEZA GRÁFICA (SIN FICHA TÉCNICA)
+                 ================================================================== -->
+            <section class="story-section" id="seccion-02">
+                <h2 class="sm-h2">SECCIÓN 2 // PIEZA GRÁFICA</h2>
+
+                <figure class="sm-figure">
+                    <img src="session 2.jpeg" alt="¿Qué pasa con el afiche cuando termina la marcha?" class="sm-image">
+                    <figcaption class="sm-caption">
+                        A través de la técnica del collage y el alto contraste, esta pieza reúne afiches de diversas marchas argentinas (educación pública, derechos de género, jubilados). Un reflejo visual de cómo los carteles se acumulan en el espacio público y en el imaginario social, construyendo una pared histórica de resistencia.
+                    </figcaption>
+                </figure>
+
+                <!-- Botón que despliega la pestaña con la Ficha Técnica en la misma página -->
+                <div class="sm-button-wrapper">
+                    <button type="button" class="sm-button" data-toggle-doc="doc-seccion-02" aria-expanded="false" aria-controls="doc-seccion-02">
+                        <span>Ficha Técnica y Atribución Legal</span>
+                        <svg class="sm-btn-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Pestaña desplegable en la misma página: Documento Ficha Técnica Sección 02 -->
+                <div class="doc-tab-panel" id="doc-seccion-02" hidden>
+                    <div class="doc-sheet">
+                        <div class="doc-sheet-header">
+                            <span class="doc-sheet-title">Ficha Técnica y Atribución Legal [ SECCIÓN 02 // PIEZA GRÁFICA ORIGINAL ]</span>
+                            <button type="button" class="doc-sheet-close" data-close-doc="doc-seccion-02" aria-label="Cerrar pestaña">
+                                &times; Cerrar
+                            </button>
+                        </div>
+                        <div class="doc-sheet-content">
+                            <p class="doc-heading">FICHA EDITORIAL &amp; GESTIÓN DE DERECHOS:</p>
+                            <p><strong>Pieza:</strong> Collage original / Intervención digital bicromática.</p>
+                            <p><strong>Autoría de la composición:</strong> Producción propia del equipo Huellas Gráfica (2026).</p>
+                            <p><strong>Recursos utilizados:</strong> Fotografías de archivo intervenidas mediante técnicas de umbral y mapa de degradado.</p>
+                            <p><strong>Licencia de publicación:</strong> Creative Commons Atribución-NoComercial (CC BY-NC 4.0). Fotografías base bajo licencia de uso libre.</p>
+                            <ul class="doc-links-sublist">
+                                <li>• Buenos Aires, el 1 de febrero de 2025. © Luis Robayo / AFP — <a href="https://www.france24.com/es/am%C3%A9rica-latina/20250202-marcha-contra-el-discurso-de-milei-en-davos-lo-que-est%C3%A1-en-juego-para-el-colectivo-lgbtiq-y-las-mujeres" target="_blank" rel="noopener noreferrer">France 24</a></li>
+                                <li>• <a href="https://www.laizquierdadiario.com/Contra-el-ajuste-de-Milei-Marcha-este-miercoles-frente-al-Congreso-y-en-todo-el-pais" target="_blank" rel="noopener noreferrer">La Izquierda Diario - Marcha frente al Congreso</a></li>
+                                <li>• <a href="https://ctaa.org.ar/movilidad-jubilatoria-marcha-contra-el-veto-de-milei-en-tucuman/" target="_blank" rel="noopener noreferrer">CTAA - Movilidad jubilatoria, marcha contra el veto en Tucumán</a></li>
+                                <li>• Foto: Marisol Martínez — <a href="https://letraslibres.com/politica/el-futuro-visto-desde-la-marcha-del-8m/" target="_blank" rel="noopener noreferrer">Letras Libres - El futuro visto desde la marcha del 8M</a></li>
+                                <li>• Día Internacional de la Mujer Trabajadora Enrique Garcia Medina — <a href="https://www.pagina12.com.ar/2026/03/04/dia-internacional-de-la-mujer-trabajadora-por-queeste-2026-se-marcha-el-9-de-marzo/" target="_blank" rel="noopener noreferrer">Página 12</a></li>
+                            </ul>
+                            <hr class="doc-divider">
+                            <p>
+                                La licencia Creative Commons CC BY-NC-SA 4.0 establece las condiciones legales bajo las cuales el público puede usar, compartir y adaptar una obra. Sus componentes significan:
+                            </p>
+                            <ul class="doc-list">
+                                <li><strong>● BY (Atribución):</strong> Se debe dar el crédito correspondiente al autor original, proporcionar un enlace a la licencia e indicar si se realizaron cambios.</li>
+                                <li><strong>● NC (No Comercial):</strong> El material no puede ser utilizado para obtener ventajas comerciales ni fines de lucro monetario.</li>
+                                <li><strong>● SA (Compartir Igual):</strong> Si alguien remezcla, transforma o crea una obra derivada a partir de este material, debe distribuir su nueva versión obligatoriamente bajo esta misma licencia exacta.</li>
+                                <li><strong>● 4.0 Internacional:</strong> Es la versión estandarizada actual de la licencia, diseñada para tener validez legal en todo el mundo.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 SECCIÓN 03 // ARCHIVO Y RECOMENDACIÓN CURADA
+                 ================================================================== -->
+            <section class="story-section" id="seccion-03">
+                <h2 class="sm-h2 sm-muted">SECCIÓN 03 // ARCHIVO Y RECOMENDACIÓN CURADA</h2>
+
+                <h3 class="sm-h3">
+                    Matrices en la calle: la gráfica colectiva de <em>Vivas Nos Queremos</em>
+                </h3>
+
+                <p class="sm-paragraph">
+                    Las marchas no solo se escuchan; se miran, se tocan y se recuerdan a través de su visualidad. Cuando una manifestación se disuelve, el eco de los cánticos desaparece, pero los afiches adheridos con engrudo a las paredes y persianas continúan interpelando al transeúnte durante meses. En esa persistencia urbana, el diseño gráfico deja de ser un accesorio comunicacional para convertirse en un dispositivo directo de memoria colectiva.
+                </p>
+
+                <p class="sm-paragraph">
+                    Dentro de este territorio, la Campaña Gráfica Vivas Nos Queremos constituye uno de los fenómenos más potentes de reapropiación del espacio público en América Latina. Frente a la inmediatez y la saturación de los soportes digitales, el proyecto recupera la xilografía —el grabado manual sobre madera— para producir imágenes de alto contraste que transforman el dolor y la demanda de justicia en una presencia física ineludible en las calles.
+                </p>
+
+                <p class="sm-paragraph">
+                    Nacida a fines de 2014 en México y replicada de forma masiva en Argentina a partir de las primeras movilizaciones de Ni Una Menos y las marchas del 8M, Vivas Nos Queremos funciona como un colectivo y una red abierta de producción gráfica comunitaria.
+                </p>
+
+                <p class="sm-paragraph">
+                    <strong>El proyecto opera bajo tres ejes fundamentales:</strong>
+                </p>
+
+                <ul class="sm-bullet-list">
+                    <li>
+                        <p>
+                            <span>La técnica del grabado y la economía de recursos:</span>
+                            <span> Al utilizar matrices talladas a mano y estamparlas con tinta negra sobre papeles de bajo gramaje (afiche blanco, papel madera o periódico), las piezas logran una síntesis visual inmediata, cruda y de gran legibilidad a la distancia, remitiendo a las tradiciones del grabado popular latinoamericano.</span>
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            <span>Descentralización y acción colectiva:</span>
+                            <span> Los talleres de estampado no se conciben como espacios cerrados de producción artística individual, sino como jornadas abiertas donde activistas, diseñadores y transeúntes imprimen los carteles de forma comunitaria. El cartel no lleva firma de autor; pertenece al movimiento que lo sostiene y a la pared que lo aloja.</span>
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            <span>El afiche como disparador del recuerdo:</span>
+                            <span> Años después de una marcha particular, la presencia desgastada de un grabado de Vivas Nos Queremos en una ochava o columna de alumbrado reactiva instantáneamente el reclamo, demostrando cómo una pieza gráfica callejera puede mantener viva una conversación social urgente en el imaginario colectivo.</span>
+                        </p>
+                    </li>
+                </ul>
+
+                <!-- Botón que despliega la pestaña con la Ficha Técnica en la misma página -->
+                <div class="sm-button-wrapper">
+                    <button type="button" class="sm-button" data-toggle-doc="doc-seccion-03" aria-expanded="false" aria-controls="doc-seccion-03">
+                        <span>Ficha Técnica y Atribución Legal</span>
+                        <svg class="sm-btn-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Pestaña desplegable en la misma página: Documento Ficha Técnica Sección 03 -->
+                <div class="doc-tab-panel" id="doc-seccion-03" hidden>
+                    <div class="doc-sheet">
+                        <div class="doc-sheet-header">
+                            <span class="doc-sheet-title">Ficha Técnica y Atribución Legal [ SECCIÓN 03 // ARCHIVO Y RECOMENDACIÓN CURADA ]</span>
+                            <button type="button" class="doc-sheet-close" data-close-doc="doc-seccion-03" aria-label="Cerrar pestaña">
+                                &times; Cerrar
+                            </button>
+                        </div>
+                        <div class="doc-sheet-content">
+                            <p><strong>Nombre del proyecto:</strong> Campaña Gráfica Vivas Nos Queremos (Red de gráfica comunitaria México / Argentina).</p>
+                            <p><strong>Soporte / Medio:</strong> Repositorio digital de grabados de libre descarga para pegatinas en el espacio público.</p>
+                            <p><strong>Condición legal y licenciamiento:</strong> Las piezas gráficas del colectivo se distribuyen bajo licencias abiertas y comunitarias de tipo Creative Commons (CC BY-NC-SA 4.0: Atribución - No Comercial - Compartir Igual) y Copyleft social, habilitando la libre reproducción, impresión manual y difusión con fines no comerciales ni lucrativos.</p>
+                            <p><strong>Costo de licenciamiento:</strong> $0 ARS / $0 USD (Recurso de uso libre bajo atribución comunitaria).</p>
+                            <p><strong>Enlace de referencia sugerido:</strong> vivasnosqueremos.wordpress.com / Archivo de acción gráfica callejera.</p>
+                            <hr class="doc-divider">
+                            <p>
+                                La licencia Creative Commons CC BY-NC-SA 4.0 establece las condiciones legales bajo las cuales el público puede usar, compartir y adaptar una obra. Sus componentes significan:
+                            </p>
+                            <ul class="doc-list">
+                                <li><strong>● BY (Atribución):</strong> Se debe dar el crédito correspondiente al autor original, proporcionar un enlace a la licencia e indicar si se realizaron cambios.</li>
+                                <li><strong>● NC (No Comercial):</strong> El material no puede ser utilizado para obtener ventajas comerciales ni fines de lucro monetario.</li>
+                                <li><strong>● SA (Compartir Igual):</strong> Si alguien remezcla, transforma o crea una obra derivada a partir de este material, debe distribuir su nueva versión obligatoriamente bajo esta misma licencia exacta.</li>
+                                <li><strong>● 4.0 Internacional:</strong> Es la versión estandarizada actual de la licencia, diseñada para tener validez legal en todo el mundo.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 CRÉDITOS FINALES / FOOTER CON LOGO FOOTER E INTEGRANTES
+                 ================================================================== -->
+            <footer class="story-credits" id="creditos">
+                <div class="credits-divider"></div>
+
+                <div class="credits-top-row">
+                    <div class="credits-brand-block">
+                        <h2 class="credits-heading">MEMORIA IMPRESA</h2>
+                        <p class="credits-lead">
+                            <strong>El diseño de las luchas: memoria del pasado y expresión del presente.</strong>
+                        </p>
+                    </div>
+                    <div class="credits-footer-logo-wrap">
+                        <img src="logo footer.png" alt="Logo Legislación y Práctica Profesional - LPP" class="credits-footer-logo">
+                    </div>
+                </div>
+
+                <!-- Lista de integrantes del equipo -->
+                <div class="credits-team-section">
+                    <h3 class="credits-team-title">Integrantes del equipo</h3>
+                    <ul class="credits-team-list">
+                        <li>Pasetto, Lautaro</li>
+                        <li>Palavecino, Elias</li>
+                        <li>Perconti, Matias</li>
+                        <li>Pérez, Catalina</li>
+                        <li>Pessarello, Luz</li>
+                    </ul>
+                </div>
+
+                <div class="credits-attribution">
+                    <span class="credits-left">Legislación y práctica profesional 2026</span>
+                    <span class="credits-right">Facultad de Arquitectura, Planeamiento y Diseño | UNR</span>
+                </div>
+            </footer>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
