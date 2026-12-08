@@ -1,6 +1,9 @@
 # Memoria Impresa — El diseño de las luchas
 ### Memoria del pasado y expresión del presente
 
+🌐 **Publicación en vivo:** https://memoria-impresa.web.app  
+👤 **Portfolio del desarrollador:** https://alejandro-batistoni.web.app
+
 Publicación editorial y visual desarrollada para la cátedra **Legislación y Práctica Profesional (2026)** de la Facultad de Arquitectura, Planeamiento y Diseño (FAPyD - UNR).
 
 Los carteles de protesta funcionan como huellas visuales en las calles que mantienen vivas las luchas del pasado en la memoria colectiva.

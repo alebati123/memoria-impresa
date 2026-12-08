@@ -1,0 +1,13 @@
+{
+  "hosting": {
+    "site": "memoria-impresa",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      ".git/**",
+      "**/.*",
+      "README.md"
+    ]
+  }
+}
